@@ -2,7 +2,7 @@
 
 An agent skill for designing, building, auditing, and documenting interfaces that read as made by a person, not generated. One skill covers creative direction, implementation, screenshot studies and audits, UI/UX search, and developer handoff specifications — with accessibility, existing brand, and your project's constraints ranked above any house style.
 
-**By [Vibhav Thoota](https://github.com/Shourya-Thoota) / [Pansophy LLC](https://github.com/Shourya-Thoota).**
+**By [Vibhav Thoota](https://github.com/Shourya-Thoota).**
 
 ## What it does
 
@@ -45,7 +45,7 @@ Works with any agent that supports the Agent Skills format (Claude Code, Perplex
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 Pansophy LLC.
+[MIT](LICENSE).
 
 ---
 
